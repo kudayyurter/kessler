@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-21",
+  "commit": "2765075b31937fa05392dc1538e0e9e57b2199a8",
+  "generatedAt": "2026-12-21T12:41:32.223460+00:00",
+  "timeMs": 1797868103000,
+  "snapshotAgeHours": 3.1141047222222222,
+  "sampled": 500,
+  "failed": 0,
+  "failures": {
+    "site": 0,
+    "reference": 0,
+    "both": 0
+  },
+  "byType": {
+    "PAY": {
+      "n": 298,
+      "maxKm": 0.04546661951892694,
+      "p95Km": 0.043800407848125174
+    },
+    "DEB": {
+      "n": 160,
+      "maxKm": 0.043629564001382626,
+      "p95Km": 0.04104093033758511
+    },
+    "R/B": {
+      "n": 35,
+      "maxKm": 0.0428528651041105,
+      "p95Km": 0.04274770077497239
+    },
+    "UNK": {
+      "n": 7,
+      "maxKm": 0.040437522770098,
+      "p95Km": 0.040437522770098
+    }
+  },
+  "byRegime": {
+    "LEO": {
+      "n": 441,
+      "maxKm": 0.04546661951892694,
+      "p95Km": 0.04327068848742259
+    },
+    "HIGH": {
+      "n": 59,
+      "maxKm": 0.043629564001382626,
+      "p95Km": 0.04117466989350773
+    }
+  },
+  "age": {
+    "p50Days": 0.6159981870382804,
+    "p95Days": 1.8445013370372632,
+    "staleShare": 0.022
+  },
+  "iss": {
+    "groundKm": 0.18788376894428782,
+    "altDiffKm": -0.0030547674626291155,
+    "theirs": {
+      "latDeg": 50.666654075489,
+      "lonDeg": -128.99712590416,
+      "altKm": 419.87904547025,
+      "timestamp": 1797868103
+    }
+  },
+  "worst": [
+    {
+      "noradId": 59631,
+      "name": "STARLINK-31749",
+      "type": "PAY",
+      "regime": "LEO",
+      "ageDays": 0.45976254703945585,
+      "groundKm": 0.04546661951892694,
+      "altDiffKm": -0.00013912586143760564,
+      "ok": true
+    },
+    {
+      "noradId": 63802,
+      "name": "STARLINK-33975",
+      "type": "PAY",
+      "regime": "LEO",
+      "ageDays": 0.6553051170377379,
+      "groundKm": 0.0452792611045411,
+      "altDiffKm": -0.00022877872436311009,
+      "ok": true
+    },
+    {
+      "noradId": 58742,
+      "name": "STARLINK-31151",
+      "type": "PAY",
+      "regime": "LEO",
+      "ageDays": 0.4581776870360198,
+      "groundKm": 0.045097602571946414,
+      "altDiffKm": -0.00002623186406935929,
+      "ok": true
+    },
+    {
+      "noradId": 48356,
+      "name": "STARLINK-2637",
+      "type": "PAY",
+      "regime": "LEO",
+      "ageDays": 0.6441282070385969,
+      "groundKm": 0.04504219806826123,
+      "altDiffKm": -0.000030990416519216524,
+      "ok": true
+    },
+    {
+      "noradId": 67330,
+      "name": "STARLINK-36483",
+      "type": "PAY",
+      "regime": "LEO",
+      "ageDays": 0.5250909970375344,
+      "groundKm": 0.045013097756295334,
+      "altDiffKm": 0.000004555799932859372,
+      "ok": true
+    },
+    {
+      "noradId": 100877,
+      "name": "STARLINK-40082",
+      "type": "PAY",
+      "regime": "LEO",
+      "ageDays": 1.2046723070384837,
+      "groundKm": 0.04495525753342006,
+      "altDiffKm": -0.00014383135209072861,
+      "ok": true
+    },
+    {
+      "noradId": 67923,
+      "name": "STARLINK-36406",
+      "type": "PAY",
+      "regime": "LEO",
+      "ageDays": 0.4215390170372857,
+      "groundKm": 0.04478346297120937,
+      "altDiffKm": 0.00003478675387214025,
+      "ok": true
+    },
+    {
+      "noradId": 50816,
+      "name": "STARLINK-3342",
+      "type": "PAY",
+      "regime": "LEO",
+      "ageDays": 1.0808422470375343,
+      "groundKm": 0.04465242320778153,
+      "altDiffKm": -0.00002721016448958835,
+      "ok": true
+    },
+    {
+      "noradId": 62883,
+      "name": "STARLINK-11419 [DTC]",
+      "type": "PAY",
+      "regime": "LEO",
+      "ageDays": 0.541513047036065,
+      "groundKm": 0.04453930651696524,
+      "altDiffKm": -0.0001497309455658069,
+      "ok": true
+    },
+    {
+      "noradId": 52544,
+      "name": "STARLINK-3944",
+      "type": "PAY",
+      "regime": "LEO",
+      "ageDays": 0.32524305703622325,
+      "groundKm": 0.044467751774258615,
+      "altDiffKm": -0.00009061709977231658,
+      "ok": true
+    }
+  ]
+}
