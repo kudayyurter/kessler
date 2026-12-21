@@ -1,14 +1,14 @@
 # Position accuracy
 
-## Week of 2026-12-08 — ✅ PASS
+## Week of 2026-12-14 — ✅ PASS
 
 | Check | Value | Limit | Result |
 |---|---|---|---|
 | Math error (ground), weekly max | 0.046 km | 1 | PASS |
 | Site-only failures, share of sampled, weekly max | 0.00% | 0.005 | PASS |
-| ISS ground distance, weekly max | 0.589 km | 25 | PASS |
-| ISS altitude difference, weekly max | 0.065 km | 10 | PASS |
-| Snapshot age at capture (h), weekly max | 5.1 h | 12 | PASS |
+| ISS ground distance, weekly max | 0.632 km | 25 | PASS |
+| ISS altitude difference, weekly max | 0.019 km | 10 | PASS |
+| Snapshot age at capture (h), weekly max | 5.9 h | 12 | PASS |
 | Daily captures present | 6 of 7 | 4 | PASS |
 
 Missing days: 2026-12-14
@@ -17,12 +17,12 @@ Missing days: 2026-12-14
 
 | Date | Snapshot age (h) | Sampled | Failures site / reference / both | Element age p50 / p95 (d) | Element age > 3 d |
 |---|---|---|---|---|---|
-| 2026-12-08 | 0.1 | 500 | 0 / 0 / 0 | 0.45 / 2.62 | 4.4% |
-| 2026-12-09 | 2.7 | 500 | 0 / 0 / 0 | 0.55 / 2.82 | 5.0% |
-| 2026-12-10 | 4.4 | 500 | 0 / 0 / 0 | 0.71 / 2.33 | 3.2% |
-| 2026-12-11 | 5.1 | 500 | 0 / 0 / 0 | 0.83 / 2.11 | 3.4% |
-| 2026-12-12 | 3.8 | 500 | 0 / 0 / 0 | 0.66 / 2.45 | 3.4% |
-| 2026-12-13 | 3.3 | 500 | 0 / 0 / 0 | 0.68 / 3.24 | 5.6% |
+| 2026-12-15 | 1.5 | 500 | 0 / 0 / 0 | 0.56 / 2.79 | 4.4% |
+| 2026-12-16 | 4.7 | 500 | 0 / 0 / 0 | 0.64 / 3.32 | 5.6% |
+| 2026-12-17 | 0.8 | 500 | 0 / 0 / 0 | 0.45 / 3.35 | 5.8% |
+| 2026-12-18 | 0.3 | 500 | 0 / 0 / 0 | 0.42 / 2.38 | 4.2% |
+| 2026-12-19 | 5.8 | 500 | 0 / 0 / 0 | 0.94 / 2.97 | 4.8% |
+| 2026-12-20 | 5.9 | 500 | 0 / 0 / 0 | 0.83 / 2.80 | 4.6% |
 
 Element age measures Space-Track's tracking cadence, not the site's freshness, so it is not a check.
 
@@ -30,16 +30,16 @@ Element age measures Space-Track's tracking cadence, not the site's freshness, s
 
 | NORAD ID | Name | Type | Regime | Ground (km) | Δalt (km) |
 |---|---|---|---|---|---|
-| 44628 | ICON | PAY | LEO | 0.046 | -0.000 |
-| 67349 | STARLINK-36457 | PAY | LEO | 0.046 | -0.000 |
-| 64384 | STARLINK-34271 | PAY | LEO | 0.046 | 0.000 |
-| 44311 | BUFENG 1B | PAY | LEO | 0.046 | -0.000 |
-| 68932 | KUIPER-00420 | PAY | LEO | 0.046 | 0.000 |
-| 58633 | STARLINK-31022 | PAY | LEO | 0.045 | -0.000 |
-| 59233 | STARLINK-31459 | PAY | LEO | 0.045 | -0.000 |
-| 66865 | STARLINK-36117 | PAY | LEO | 0.045 | -0.000 |
-| 58608 | STARLINK-31067 | PAY | LEO | 0.045 | 0.000 |
-| 53807 | BLUEWALKER-3 | PAY | LEO | 0.045 | 0.000 |
+| 66424 | STARLINK-35588 | PAY | LEO | 0.046 | 0.000 |
+| 61618 | YAOGAN-43 03B | PAY | LEO | 0.046 | -0.000 |
+| 58729 | STARLINK-31115 | PAY | LEO | 0.046 | 0.000 |
+| 67040 | STARLINK-35786 | PAY | LEO | 0.046 | -0.000 |
+| 57353 | STARLINK-6324 | PAY | LEO | 0.046 | -0.000 |
+| 59489 | STARLINK-31638 | PAY | LEO | 0.046 | -0.000 |
+| 56841 | STARLINK-30078 | PAY | LEO | 0.046 | 0.000 |
+| 68004 | STARLINK-36888 | PAY | LEO | 0.046 | 0.000 |
+| 42952 | ARIANE 5 R/B | R/B | HIGH | 0.046 | 0.000 |
+| 59154 | STARLINK-31270 | PAY | LEO | 0.046 | 0.000 |
 
 ## 12-week trend
 
@@ -56,3 +56,4 @@ Element age measures Space-Track's tracking cadence, not the site's freshness, s
 | 2026-11-16 | PASS | 0.047 | 0.778 |
 | 2026-11-30 | PASS | 0.045 | 1.269 |
 | 2026-12-08 | PASS | 0.046 | 0.589 |
+| 2026-12-14 | PASS | 0.046 | 0.632 |
