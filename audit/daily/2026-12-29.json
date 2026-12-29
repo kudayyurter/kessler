@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-29",
+  "commit": "2765075b31937fa05392dc1538e0e9e57b2199a8",
+  "generatedAt": "2026-12-29T12:41:32.215185+00:00",
+  "timeMs": 1798557286000,
+  "snapshotAgeHours": 2.5538291666666666,
+  "sampled": 500,
+  "failed": 0,
+  "failures": {
+    "site": 0,
+    "reference": 0,
+    "both": 0
+  },
+  "byType": {
+    "PAY": {
+      "n": 298,
+      "maxKm": 0.04615012289724897,
+      "p95Km": 0.04354338553062072
+    },
+    "DEB": {
+      "n": 160,
+      "maxKm": 0.043809804685393285,
+      "p95Km": 0.04133656352175317
+    },
+    "R/B": {
+      "n": 35,
+      "maxKm": 0.042214605946821186,
+      "p95Km": 0.04176084618720263
+    },
+    "UNK": {
+      "n": 7,
+      "maxKm": 0.03971174715424795,
+      "p95Km": 0.03971174715424795
+    }
+  },
+  "byRegime": {
+    "LEO": {
+      "n": 433,
+      "maxKm": 0.04615012289724897,
+      "p95Km": 0.0429248302196194
+    },
+    "HIGH": {
+      "n": 67,
+      "maxKm": 0.043809804685393285,
+      "p95Km": 0.04176084618720263
+    }
+  },
+  "age": {
+    "p50Days": 0.5145572896293358,
+    "p95Days": 2.095003749629833,
+    "staleShare": 0.034
+  },
+  "iss": {
+    "groundKm": 1.2307967707972474,
+    "altDiffKm": -0.012130949789593615,
+    "theirs": {
+      "latDeg": -0.66898646181099,
+      "lonDeg": 85.382130256825,
+      "altKm": 421.80695051081,
+      "timestamp": 1798557286
+    }
+  },
+  "worst": [
+    {
+      "noradId": 101778,
+      "name": "LOXSAT",
+      "type": "PAY",
+      "regime": "LEO",
+      "ageDays": 0.4227207996311894,
+      "groundKm": 0.04615012289724897,
+      "altDiffKm": 0.00018752142420908058,
+      "ok": true
+    },
+    {
+      "noradId": 59353,
+      "name": "STARLINK-31413",
+      "type": "PAY",
+      "regime": "LEO",
+      "ageDays": 0.4575516096298783,
+      "groundKm": 0.046022056627388404,
+      "altDiffKm": -0.00013416824430123597,
+      "ok": true
+    },
+    {
+      "noradId": 59395,
+      "name": "YAOGAN-42 01",
+      "type": "PAY",
+      "regime": "LEO",
+      "ageDays": 0.3265343196303756,
+      "groundKm": 0.04562228029824198,
+      "altDiffKm": 0.00012769461284278805,
+      "ok": true
+    },
+    {
+      "noradId": 60934,
+      "name": "STARLINK-11237 [DTC]",
+      "type": "PAY",
+      "regime": "LEO",
+      "ageDays": 0.5081532296300817,
+      "groundKm": 0.04562148787076776,
+      "altDiffKm": -0.00034245152278344904,
+      "ok": true
+    },
+    {
+      "noradId": 61201,
+      "name": "STARLINK-11257 [DTC]",
+      "type": "PAY",
+      "regime": "LEO",
+      "ageDays": 0.44636167963098594,
+      "groundKm": 0.04518727358115209,
+      "altDiffKm": 0.0000474772836014381,
+      "ok": true
+    },
+    {
+      "noradId": 57290,
+      "name": "STARLINK-30198",
+      "type": "PAY",
+      "regime": "LEO",
+      "ageDays": 0.5875680096322519,
+      "groundKm": 0.04464705236569409,
+      "altDiffKm": 0.000051360341956296907,
+      "ok": true
+    },
+    {
+      "noradId": 55385,
+      "name": "STARLINK-5556",
+      "type": "PAY",
+      "regime": "LEO",
+      "ageDays": 1.0813904196308277,
+      "groundKm": 0.044505996592334916,
+      "altDiffKm": -0.00009692649769021955,
+      "ok": true
+    },
+    {
+      "noradId": 65935,
+      "name": "STARLINK-35155",
+      "type": "PAY",
+      "regime": "LEO",
+      "ageDays": 0.5830680096294262,
+      "groundKm": 0.04444364832670633,
+      "altDiffKm": 0.000010721720684614411,
+      "ok": true
+    },
+    {
+      "noradId": 69766,
+      "name": "KUIPER-00569",
+      "type": "PAY",
+      "regime": "LEO",
+      "ageDays": 0.5064017396319354,
+      "groundKm": 0.04419185148008549,
+      "altDiffKm": 0.00011970135028605,
+      "ok": true
+    },
+    {
+      "noradId": 67496,
+      "name": "STARLINK-36534",
+      "type": "PAY",
+      "regime": "LEO",
+      "ageDays": 0.6809515396287706,
+      "groundKm": 0.04405020730405456,
+      "altDiffKm": 0.00007154361401262577,
+      "ok": true
+    }
+  ]
+}
